@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk ls:*)",
+      "Bash(rtk git:*)"
+    ],
+    "additionalDirectories": [
+      "g:\\project\\ETL_Learn\\docs"
+    ]
+  }
+}

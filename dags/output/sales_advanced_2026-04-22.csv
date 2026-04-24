@@ -1,0 +1,5 @@
+city,total_sales,completed_orders,pending_orders,cancelled_orders,total_orders
+Bangkok,3800.5,2,1,1,4
+Chiang Mai,3620.0,3,0,0,3
+Phuket,2850.0,2,0,0,2
+Khon Kaen,0.0,0,1,0,1
